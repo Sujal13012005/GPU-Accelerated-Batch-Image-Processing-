@@ -272,5 +272,5 @@ Binary Edges (W×H bytes)
 - Implement **multi-GPU** processing for very large batches
 
 ## Author
-
-Yuvraj Verma — CUDA at Scale for the Enterprise Specialization, Coursera
+Sujal 
+— CUDA at Scale for the Enterprise Specialization, Coursera
